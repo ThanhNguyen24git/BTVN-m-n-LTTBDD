@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:paddingTop="32dp"
+        android:paddingBottom="32dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="UI Components List"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView android:text="Display" style="@style/ComponentCategoryText"/>
+        <Button
+            android:id="@+id/btnTextDetail"
+            android:text="Text - Displays text"
+            style="@style/ComponentItemButton" />
+        <Button
+            android:id="@+id/btnImages"
+            android:text="Image - Displays an image"
+            style="@style/ComponentItemButton" />
+
+        <TextView android:text="Input" style="@style/ComponentCategoryText"/>
+        <Button
+            android:id="@+id/btnTextField"
+            android:text="TextField - Input field for text"
+            style="@style/ComponentItemButton" />
+        <Button
+            android:id="@+id/btnPasswordField"
+            android:text="PasswordField - Input field for passwords"
+            style="@style/ComponentItemButton" />
+
+        <TextView android:text="Layout" style="@style/ComponentCategoryText"/>
+        <Button
+            android:id="@+id/btnColumn"
+            android:text="Column - Arranges elements vertically"
+            style="@style/ComponentItemButton" />
+        <Button
+            android:id="@+id/btnRowLayout"
+            android:text="Row - Arranges elements horizontally"
+            style="@style/ComponentItemButton" />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="Tự tìm hiểu"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#FF4444"
+            android:paddingVertical="12dp"
+            android:textSize="16sp"/>
+
+    </LinearLayout>
+</ScrollView>
